@@ -1,0 +1,16 @@
+
+{
+  "expo": {
+    "name": "Pragya Blitz",
+    "slug": "pragya-blitz",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.pragyablitz.app",
+      "versionCode": 1,
+      "permissions": []
+    }
+  }
+}
